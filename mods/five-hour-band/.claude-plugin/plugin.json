@@ -1,0 +1,6 @@
+{
+  "name": "five-hour-band",
+  "version": "0.1.0",
+  "description": "채팅 입력창 위에 5시간 창 사용량 막대와 경과 시간 막대를 표시한다",
+  "types": "./types/index.d.ts"
+}

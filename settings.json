@@ -1,0 +1,57 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(open \"http://localhost:5173/queue\" \"http://localhost:5173/review/2841\" \"http://localhost:5173/admin\")",
+      "Bash(open \"http://localhost:5173/queue\" \"http://localhost:5173/admin\")",
+      "Bash(curl -s -A \"Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0.0.0 Safari/537.36\" \"https://fonts.googleapis.com/css2?family=Song+Myung&display=swap\")",
+      "WebSearch",
+      "Bash(grep -rn \"className=\\\\\"badge\\\\|className={\\\\`badge\" src)",
+      "Bash(git check-ignore *)"
+    ]
+  },
+  "model": "opus",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/stop-verify-servers.sh snapshot"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/stop-verify-servers.sh check"
+          }
+        ]
+      }
+    ]
+  },
+  "enabledPlugins": {
+    "feature-dev@claude-plugins-official": true,
+    "hookify@claude-plugins-official": true,
+    "frontend-design@claude-plugins-official": true,
+    "five-hour-band@local-mods": true
+  },
+  "extraKnownMarketplaces": {
+    "claude-code-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-code"
+      }
+    },
+    "local-mods": {
+      "source": {
+        "source": "directory",
+        "path": "/Users/jaehyuk/.claude/mods"
+      }
+    }
+  },
+  "theme": "dark"
+}

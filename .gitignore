@@ -1,0 +1,14 @@
+# 기본은 전부 제외하고, 공통 하네스 파일만 허용한다
+/*
+!/.gitignore
+!/CLAUDE.md
+!/settings.json
+!/DECISIONS.md
+!/RISKS.md
+!/NOTES.md
+!/hooks/
+!/mods/
+!/skills/
+/skills/*
+!/skills/scaffold/
+!/skills/writing/
