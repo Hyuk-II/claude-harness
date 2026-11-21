@@ -10,7 +10,7 @@
       "Bash(git check-ignore *)"
     ]
   },
-  "model": "opus",
+  "model": "sonnet",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -28,6 +28,16 @@
           {
             "type": "command",
             "command": "~/.claude/hooks/stop-verify-servers.sh check"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/session-start-decisions.sh"
           }
         ]
       }
