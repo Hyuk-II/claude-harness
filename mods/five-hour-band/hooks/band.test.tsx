@@ -35,12 +35,12 @@ test('사용 색: 0 초록, 50 노랑, 100 빨강', async () => {
   expect(usageColor(100)).toBe('#ef4444')
 })
 
-test('vscode: 243x3.375px Svg 막대 2개, 사용 색과 파랑', async ($, on) => {
+test('vscode: 높이 3.375px, 너비는 band를 채우는 Svg 막대 2개, 사용 색과 파랑', async ($, on) => {
   seed(on, 30, resetMs - 2 * H)
   const ui = await $.ui.mount({ ...BAND, surface: 'vscode' } as any)
   const [used, time] = await ui.findAll({ type: 'Svg' })
   expect(used?.props?.source).toBe(barSvg(0.3, usageColor(30)))
-  expect(used?.props?.width).toBe(243)
+  expect(used?.props?.width).toBeUndefined()
   expect(used?.props?.height).toBe(3.375)
   expect(time?.props?.source).toBe(barSvg(0.6, '#3b82f6'))
   await ui.unmount()
