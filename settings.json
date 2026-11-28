@@ -59,7 +59,7 @@
     "local-mods": {
       "source": {
         "source": "directory",
-        "path": "/Users/jaehyuk/.claude/mods"
+        "path": "~/.claude/mods"
       }
     }
   },
